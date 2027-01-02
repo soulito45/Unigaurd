@@ -1,0 +1,102 @@
+[
+  {
+    "id": "R001",
+    "question": "What is cloud computing?",
+    "expected_pages": [16]
+  },
+  {
+    "id": "R002",
+    "question": "Explain cloud computing architecture.",
+    "expected_pages": [1]
+  },
+  {
+    "id": "R003",
+    "question": "What are the five essential characteristics of cloud computing?",
+    "expected_pages": [16]
+  },
+  {
+    "id": "R004",
+    "question": "Explain virtualization and hypervisors.",
+    "expected_pages": [1]
+  },
+  {
+    "id": "R005",
+    "question": "What is Infrastructure as a Service?",
+    "expected_pages": [2, 4]
+  },
+  {
+    "id": "R006",
+    "question": "What is Platform as a Service?",
+    "expected_pages": [2, 6, 7]
+  },
+  {
+    "id": "R007",
+    "question": "What is Software as a Service?",
+    "expected_pages": [2, 7, 8]
+  },
+  {
+    "id": "R008",
+    "question": "Explain the difference between SaaS, PaaS and IaaS.",
+    "expected_pages": [2, 4, 6, 7]
+  },
+  {
+    "id": "R009",
+    "question": "What is a public cloud?",
+    "expected_pages": [9]
+  },
+  {
+    "id": "R010",
+    "question": "What is a private cloud?",
+    "expected_pages": [10]
+  },
+  {
+    "id": "R011",
+    "question": "What is a hybrid cloud?",
+    "expected_pages": [10, 11]
+  },
+  {
+    "id": "R012",
+    "question": "Explain cloud multitenancy.",
+    "expected_pages": [9]
+  },
+  {
+    "id": "R013",
+    "question": "What is cloud interoperability?",
+    "expected_pages": [16]
+  },
+  {
+    "id": "R014",
+    "question": "Explain vendor lock-in in cloud computing.",
+    "expected_pages": [16]
+  },
+  {
+    "id": "R015",
+    "question": "What is rapid elasticity?",
+    "expected_pages": [16, 17]
+  },
+  {
+    "id": "R016",
+    "question": "Explain cloud scalability and fault tolerance.",
+    "expected_pages": [17]
+  },
+  {
+    "id": "R017",
+    "question": "What is pay-as-you-go pricing?",
+    "expected_pages": [16]
+  },
+  {
+    "id": "R018",
+    "question": "What is resource pooling?",
+    "expected_pages": [16]
+  },
+  {
+    "id": "R019",
+    "question": "What is broad network access?",
+    "expected_pages": [16]
+  },
+  {
+    "id": "R020",
+    "question": "What are cloud deployment models?",
+    "expected_pages": [16]
+  }
+]

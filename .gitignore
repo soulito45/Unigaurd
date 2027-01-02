@@ -10,3 +10,10 @@ frontend/dist/
 .idea/
 .DS_Store
 *.log
+!.env.example
+
+# Local vector database
+data/
+
+# Local third-party test document
+datasets/university_docs/sample_documents/6GrFZ_CC_Unit_II.pdf
